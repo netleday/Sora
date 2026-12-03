@@ -30,7 +30,7 @@ ureq = "3"
 getrandom = "0.3"
 lzma-rs = "0.3"
 md-5 = "0.10"
-notify = { version = "8", default-features = false }
+notify = { version = "9", default-features = false }
 zip = { version = "9.4", default-features = false, features = ["deflate"] }
 # without its "zip" feature: updates are the signed NSIS .exe and AppImage themselves, never archives
 # (it pulled zip 4, which has security advisories); macOS reads its .app.tar.gz without the feature
